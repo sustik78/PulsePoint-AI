@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+openai
+google-generativeai
+moviepy
+librosa
+mediapipe
+streamlit
+requests
+numpy
+soundfile

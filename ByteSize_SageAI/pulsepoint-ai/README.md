@@ -101,8 +101,17 @@ pulsepoint-ai/
 │   └── app.py           # Streamlit User Interface
 ├── uploads/             # Temporary storage for raw videos
 └── outputs/             # Processed clips ready for download
+
+
+
 ```
+
+https://github.com/user-attachments/assets/a0ca8829-584e-4b3e-b0fa-9b0e25db61e7
+
+
+
 
 ---
 
 Made with ❤️ by using AntiGravity AI
+
